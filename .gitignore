@@ -1,0 +1,11 @@
+.Rhistory
+.RData
+.Rproj.user/
+.Rproj.user/*
+.Ruserdata
+.Rapp.history
+.DS_Store
+Thumbs.db
+logs/
+results/
+*.tmp
