@@ -1,0 +1,101 @@
+source,published_term,ontology,term_id,term_name,ref_source,match_method,match_score,dataset,priority,published_norm,term_norm,dist
+Fig 1C (GO:BP),Aerobic electron transport chain,BP,GO:0019646,aerobic electron transport chain,GO,exact,1,EV_proteome,A,aerobic electron transport chain,NA,NA
+Fig 1C (GO:BP),B cell receptor signaling pathway,BP,GO:0050853,B cell receptor signaling pathway,GO,exact,1,EV_proteome,A,b cell receptor signaling pathway,NA,NA
+Fig 1C (GO:BP),"Blood coagulation, fibrin clot formation",BP,GO:0072378,"blood coagulation, fibrin clot formation",GO,exact,1,EV_proteome,A,blood coagulation fibrin clot formation,NA,NA
+Fig 1C (GO:BP),COPI coating of Golgi vesicle,BP,GO:0048205,COPI coating of Golgi vesicle,GO,exact,1,EV_proteome,A,copi coating of golgi vesicle,NA,NA
+Fig 1C (GO:BP),COPI vesicle transport,GO,GO:0048205,COPI coating of Golgi vesicle,GO,manual,1,EV_proteome,A,copi vesicle transport,NA,NA
+Fig 1C (GO:BP),COPI-coated vesicle budding,BP,GO:0035964,COPI-coated vesicle budding,GO,exact,1,EV_proteome,A,copi coated vesicle budding,NA,NA
+Fig 1C (GO:BP),Cellular respiration,BP,GO:0045333,cellular respiration,GO,exact,1,EV_proteome,A,cellular respiration,NA,NA
+Fig 1C (GO:BP),Defense response to bacterium,BP,GO:0042742,defense response to bacterium,GO,exact,1,EV_proteome,A,defense response to bacterium,NA,NA
+Fig 1C (GO:BP),Energy derivation by oxidation of organic compounds,BP,GO:0015980,energy derivation by oxidation of organic compounds,GO,exact,1,EV_proteome,A,energy derivation by oxidation of organic compounds,NA,NA
+Fig 1C (GO:BP),Golgi transport vesicle coating,BP,GO:0048200,Golgi transport vesicle coating,GO,exact,1,EV_proteome,A,golgi transport vesicle coating,NA,NA
+Fig 1C (GO:BP),Golgi vesicle transport,BP,GO:0048193,Golgi vesicle transport,GO,exact,1,EV_proteome,A,golgi vesicle transport,NA,NA
+Fig 1C (GO:BP),Mitochondrial ATP synthesis coupled electron transport,BP,GO:0042775,mitochondrial ATP synthesis coupled electron transport,GO,exact,1,EV_proteome,A,mitochondrial atp synthesis coupled electron transport,NA,NA
+Fig 1C (GO:BP),"Mitochondrial electron transport, cytochrome c to oxygen",BP,GO:0006123,"mitochondrial electron transport, cytochrome c to oxygen",GO,exact,1,EV_proteome,A,mitochondrial electron transport cytochrome c to oxygen,NA,NA
+Fig 1C (GO:BP),Positive regulation of cytokine production,BP,GO:0001819,positive regulation of cytokine production,GO,exact,1,EV_proteome,A,positive regulation of cytokine production,NA,NA
+Fig 1C (GO:BP),Positive regulation of peptidase activity,BP,GO:0010952,positive regulation of peptidase activity,GO,exact,1,EV_proteome,A,positive regulation of peptidase activity,NA,NA
+Fig 1C (GO:BP),Positive regulation of phagocytosis,BP,GO:0050766,positive regulation of phagocytosis,GO,exact,1,EV_proteome,A,positive regulation of phagocytosis,NA,NA
+Fig 1C (GO:BP),Positive regulation of protein catabolic process,BP,GO:0045732,positive regulation of protein catabolic process,GO,exact,1,EV_proteome,A,positive regulation of protein catabolic process,NA,NA
+Fig 1C (GO:BP),Protein activation cascade,BP,GO:0072376,protein activation cascade,GO,exact,1,EV_proteome,A,protein activation cascade,NA,NA
+Fig 1C (GO:BP),Protein-containing complex assembly,BP,GO:0065003,protein-containing complex assembly,GO,exact,1,EV_proteome,A,protein containing complex assembly,NA,NA
+Fig 1C (GO:BP),Proteolysis,BP,GO:0006508,proteolysis,GO,exact,1,EV_proteome,A,proteolysis,NA,NA
+Fig 1C (GO:BP),Regulation of apoptotic signaling pathway,BP,GO:2001233,regulation of apoptotic signaling pathway,GO,exact,1,EV_proteome,A,regulation of apoptotic signaling pathway,NA,NA
+Fig 1C (GO:BP),Regulation of intrinsic apoptotic signaling pathway,BP,GO:2001242,regulation of intrinsic apoptotic signaling pathway,GO,exact,1,EV_proteome,A,regulation of intrinsic apoptotic signaling pathway,NA,NA
+Fig 1C (GO:BP),Regulation of peptidase activity,BP,GO:0052547,regulation of peptidase activity,GO,exact,1,EV_proteome,A,regulation of peptidase activity,NA,NA
+Fig 1C (GO:BP),Regulation of protein catabolic process,BP,GO:0042176,regulation of protein catabolic process,GO,exact,1,EV_proteome,A,regulation of protein catabolic process,NA,NA
+Fig 1C (GO:BP),Zymogen activation,BP,GO:0031638,zymogen activation,GO,exact,1,EV_proteome,A,zymogen activation,NA,NA
+Fig S2D (GO:BP),Actin filament organization,BP,GO:0007015,actin filament organization,GO,exact,1,EV_proteome,B,actin filament organization,NA,NA
+Fig S2D (GO:BP),Actomyosin structure organization,BP,GO:0031032,actomyosin structure organization,GO,exact,1,EV_proteome,B,actomyosin structure organization,NA,NA
+Fig S2F (KEGG),Alzheimer disease,NA,hsa05010,Alzheimer disease,NA,manual,1,EV_proteome,B,alzheimer disease,NA,NA
+Fig S2F (KEGG),Amyotrophic lateral sclerosis,NA,hsa05014,Amyotrophic lateral sclerosis,NA,manual,1,EV_proteome,B,amyotrophic lateral sclerosis,NA,NA
+Fig S2F (KEGG),Antigen processing and presentation,BP,GO:0019882,antigen processing and presentation,GO,exact,1,EV_proteome,B,antigen processing and presentation,NA,NA
+Fig S2E (GO:CC),Azurophil granule,CC,GO:0042582,azurophil granule,GO,exact,1,EV_proteome,B,azurophil granule,NA,NA
+Fig S2E (GO:CC),Azurophil granule lumen,CC,GO:0035578,azurophil granule lumen,GO,exact,1,EV_proteome,B,azurophil granule lumen,NA,NA
+Fig S2F (KEGG),Cardiac muscle contraction,BP,GO:0060048,cardiac muscle contraction,GO,exact,1,EV_proteome,B,cardiac muscle contraction,NA,NA
+Fig S2D (GO:BP),Cell-cell junction assembly,BP,GO:0007043,cell-cell junction assembly,GO,exact,1,EV_proteome,B,cell cell junction assembly,NA,NA
+Fig S2D (GO:BP),Cell-matrix adhesion,BP,GO:0007160,cell-matrix adhesion,GO,exact,1,EV_proteome,B,cell matrix adhesion,NA,NA
+Fig S2F (KEGG),Cholesterol metabolism,NA,hsa04979,Cholesterol metabolism,NA,manual,1,EV_proteome,B,cholesterol metabolism,NA,NA
+Fig S2F (KEGG),Citrate cycle (TCA cycle),NA,hsa00020,Citrate cycle (TCA cycle),NA,manual,1,EV_proteome,B,citrate cycle tca cycle,NA,NA
+Fig S2E (GO:CC),Collagen-containing extracellular matrix,CC,GO:0062023,collagen-containing extracellular matrix,GO,exact,1,EV_proteome,B,collagen containing extracellular matrix,NA,NA
+Fig S2F (KEGG),Complement and coagulation cascades,NA,hsa04610,Complement and coagulation cascades,NA,manual,1,EV_proteome,B,complement and coagulation cascades,NA,NA
+Fig S2D (GO:BP),Contractile actin filament bundle assembly,BP,GO:0030038,contractile actin filament bundle assembly,GO,exact,1,EV_proteome,B,contractile actin filament bundle assembly,NA,NA
+Fig S2E (GO:CC),Cytoplasmic vesicle lumen,CC,GO:0060205,cytoplasmic vesicle lumen,GO,exact,1,EV_proteome,B,cytoplasmic vesicle lumen,NA,NA
+Fig S2F (KEGG),Diabetic cardiomyopathy,NA,hsa05415,Diabetic cardiomyopathy,NA,manual,1,EV_proteome,B,diabetic cardiomyopathy,NA,NA
+Fig S2D (GO:BP),Elastic fiber assembly,BP,GO:0048251,elastic fiber assembly,GO,exact,1,EV_proteome,B,elastic fiber assembly,NA,NA
+Fig S2D (GO:BP),Endocytosis,BP,GO:0006897,endocytosis,GO,exact,1,EV_proteome,B,endocytosis,NA,NA
+Fig S2E (GO:CC),Endoplasmic reticulum lumen,CC,GO:0005788,endoplasmic reticulum lumen,GO,exact,1,EV_proteome,B,endoplasmic reticulum lumen,NA,NA
+Fig S2E (GO:CC),Endoplasmic reticulum-Golgi intermediate compartment membrane,CC,GO:0033116,endoplasmic reticulum-Golgi intermediate compartment membrane,GO,exact,1,EV_proteome,B,endoplasmic reticulum golgi intermediate compartment membrane,NA,NA
+Fig S2E (GO:CC),Ficolin-1-rich granule,CC,GO:0101002,ficolin-1-rich granule,GO,exact,1,EV_proteome,B,ficolin 1 rich granule,NA,NA
+Fig S2E (GO:CC),Ficolin-1-rich granule lumen,CC,GO:1904813,ficolin-1-rich granule lumen,GO,exact,1,EV_proteome,B,ficolin 1 rich granule lumen,NA,NA
+Fig S2F (KEGG),Glutathione metabolism,NA,hsa00480,Glutathione metabolism,NA,manual,1,EV_proteome,B,glutathione metabolism,NA,NA
+Fig S2F (KEGG),Glyoxylate and dicarboxylate metabolism,NA,hsa00630,Glyoxylate and dicarboxylate metabolism,NA,manual,1,EV_proteome,B,glyoxylate and dicarboxylate metabolism,NA,NA
+Fig S2E (GO:CC),High-density lipoprotein particle,CC,GO:0034364,high-density lipoprotein particle,GO,exact,1,EV_proteome,B,high density lipoprotein particle,NA,NA
+Fig S2D (GO:BP),Homotypic cell-cell adhesion,BP,GO:0034109,homotypic cell-cell adhesion,GO,exact,1,EV_proteome,B,homotypic cell cell adhesion,NA,NA
+Fig S2F (KEGG),Huntington disease,NA,hsa05016,Huntington disease,NA,manual,1,EV_proteome,B,huntington disease,NA,NA
+Fig S2D (GO:BP),Integrin-mediated signaling pathway,BP,GO:0007229,integrin-mediated signaling pathway,GO,exact,1,EV_proteome,B,integrin mediated signaling pathway,NA,NA
+Fig S2E (GO:CC),Intracellular organelle lumen,CC,GO:0070013,intracellular organelle lumen,GO,exact,1,EV_proteome,B,intracellular organelle lumen,NA,NA
+Fig S2E (GO:CC),Lysosomal lumen,CC,GO:0043202,lysosomal lumen,GO,exact,1,EV_proteome,B,lysosomal lumen,NA,NA
+Fig S2E (GO:CC),Lysosome,CC,GO:0005764,lysosome,GO,exact,1,EV_proteome,B,lysosome,NA,NA
+Fig S2D (GO:BP),Maintenance of blood-brain barrier,BP,GO:0035633,maintenance of blood-brain barrier,GO,exact,1,EV_proteome,B,maintenance of blood brain barrier,NA,NA
+Fig S2E (GO:CC),Mitochondrial matrix,CC,GO:0005759,mitochondrial matrix,GO,exact,1,EV_proteome,B,mitochondrial matrix,NA,NA
+Fig S2E (GO:CC),Mitochondrial respiratory chain complex IV,BP,GO:0032981,mitochondrial respiratory chain complex I assembly,GO,fuzzy,0.932063492063492,EV_proteome,B,mitochondrial respiratory chain complex iv,mitochondrial respiratory chain complex i assembly,0.06793650793650796
+Fig S2D (GO:BP),Muscle contraction,BP,GO:0006936,muscle contraction,GO,exact,1,EV_proteome,B,muscle contraction,NA,NA
+Fig S2D (GO:BP),Muscle organ development,BP,GO:0007517,muscle organ development,GO,exact,1,EV_proteome,B,muscle organ development,NA,NA
+Fig S2D (GO:BP),Myofibril assembly,BP,GO:0030239,myofibril assembly,GO,exact,1,EV_proteome,B,myofibril assembly,NA,NA
+Fig S2D (GO:BP),Negative regulation of cell migration,BP,GO:0030336,negative regulation of cell migration,GO,exact,1,EV_proteome,B,negative regulation of cell migration,NA,NA
+Fig S2F (KEGG),Neutrophil extracellular trap formation,BP,GO:0140645,neutrophic extracellular trap formation,GO,fuzzy,0.9609761583445794,EV_proteome,B,neutrophil extracellular trap formation,neutrophic extracellular trap formation,0.03902384165542061
+Fig S2D (GO:BP),Nuclear envelope organization,BP,GO:0006998,nuclear envelope organization,GO,exact,1,EV_proteome,B,nuclear envelope organization,NA,NA
+Fig S2F (KEGG),Oxidative phosphorylation,BP,GO:0006119,oxidative phosphorylation,GO,exact,1,EV_proteome,B,oxidative phosphorylation,NA,NA
+Fig S2F (KEGG),PPAR signaling pathway,NA,hsa03320,PPAR signaling pathway,NA,manual,1,EV_proteome,B,ppar signaling pathway,NA,NA
+Fig S2F (KEGG),Parkinson disease,NA,hsa05012,Parkinson disease,NA,manual,1,EV_proteome,B,parkinson disease,NA,NA
+Fig S2F (KEGG),Pathways of neurodegeneration,NA,hsa05022,Pathways of neurodegeneration - multiple diseases,NA,manual,1,EV_proteome,B,pathways of neurodegeneration,NA,NA
+Fig S2E (GO:CC),Phagocytic vesicle,CC,GO:0045335,phagocytic vesicle,GO,exact,1,EV_proteome,B,phagocytic vesicle,NA,NA
+Fig S2F (KEGG),Phagosome,NA,hsa04145,Phagosome,NA,manual,1,EV_proteome,B,phagosome,NA,NA
+Fig S2F (KEGG),Platelet activation,BP,GO:0030168,platelet activation,GO,exact,1,EV_proteome,B,platelet activation,NA,NA
+Fig S2D (GO:BP),Platelet aggregation,BP,GO:0070527,platelet aggregation,GO,exact,1,EV_proteome,B,platelet aggregation,NA,NA
+Fig S2E (GO:CC),Platelet alpha granule,CC,GO:0031091,platelet alpha granule,GO,exact,1,EV_proteome,B,platelet alpha granule,NA,NA
+Fig S2E (GO:CC),Platelet alpha granule lumen,CC,GO:0031093,platelet alpha granule lumen,GO,exact,1,EV_proteome,B,platelet alpha granule lumen,NA,NA
+Fig S2D (GO:BP),Positive regulation of actin filament bundle assembly,BP,GO:0032233,positive regulation of actin filament bundle assembly,GO,exact,1,EV_proteome,B,positive regulation of actin filament bundle assembly,NA,NA
+Fig S2D (GO:BP),Positive regulation of microtubule nucleation,BP,GO:0090063,positive regulation of microtubule nucleation,GO,exact,1,EV_proteome,B,positive regulation of microtubule nucleation,NA,NA
+Fig S2D (GO:BP),Positive regulation of wound healing,BP,GO:0090303,positive regulation of wound healing,GO,exact,1,EV_proteome,B,positive regulation of wound healing,NA,NA
+Fig S2F (KEGG),Prion disease,NA,hsa05020,Prion disease,NA,manual,1,EV_proteome,B,prion disease,NA,NA
+Fig S2F (KEGG),Proteasome,NA,hsa03050,Proteasome,NA,manual,1,EV_proteome,B,proteasome,NA,NA
+Fig S2F (KEGG),Protein processing in endoplasmic reticulum,NA,hsa04141,Protein processing in endoplasmic reticulum,NA,manual,1,EV_proteome,B,protein processing in endoplasmic reticulum,NA,NA
+Fig S2D (GO:BP),Regulation of cell migration,BP,GO:0030334,regulation of cell migration,GO,exact,1,EV_proteome,B,regulation of cell migration,NA,NA
+Fig S2D (GO:BP),Regulation of cell-matrix adhesion,BP,GO:0001952,regulation of cell-matrix adhesion,GO,exact,1,EV_proteome,B,regulation of cell matrix adhesion,NA,NA
+Fig S2D (GO:BP),Regulation of focal adhesion assembly,BP,GO:0051893,regulation of focal adhesion assembly,GO,exact,1,EV_proteome,B,regulation of focal adhesion assembly,NA,NA
+Fig S2D (GO:BP),Regulation of microtubule nucleation,BP,GO:0010968,regulation of microtubule nucleation,GO,exact,1,EV_proteome,B,regulation of microtubule nucleation,NA,NA
+Fig S2E (GO:CC),Respiratory chain complex IV,CC,GO:0045277,respiratory chain complex IV,GO,exact,1,EV_proteome,B,respiratory chain complex iv,NA,NA
+Fig S2F (KEGG),Rheumatoid arthritis,NA,hsa05323,Rheumatoid arthritis,NA,manual,1,EV_proteome,B,rheumatoid arthritis,NA,NA
+Fig S2E (GO:CC),Secretory granule lumen,CC,GO:0034774,secretory granule lumen,GO,exact,1,EV_proteome,B,secretory granule lumen,NA,NA
+Fig S2E (GO:CC),Secretory granule membrane,CC,GO:0030667,secretory granule membrane,GO,exact,1,EV_proteome,B,secretory granule membrane,NA,NA
+Fig S2E (GO:CC),Specific granule lumen,CC,GO:0035580,specific granule lumen,GO,exact,1,EV_proteome,B,specific granule lumen,NA,NA
+Fig S2E (GO:CC),Spherical high-density lipoprotein particle,CC,GO:0034366,spherical high-density lipoprotein particle,GO,exact,1,EV_proteome,B,spherical high density lipoprotein particle,NA,NA
+Fig S2F (KEGG),Spinocerebellar ataxia,NA,hsa05017,Spinocerebellar ataxia,NA,manual,1,EV_proteome,B,spinocerebellar ataxia,NA,NA
+Fig S2D (GO:BP),Stress fiber assembly,BP,GO:0043149,stress fiber assembly,GO,exact,1,EV_proteome,B,stress fiber assembly,NA,NA
+Fig S2D (GO:BP),Substrate adhesion-dependent cell spreading,BP,GO:0034446,substrate adhesion-dependent cell spreading,GO,exact,1,EV_proteome,B,substrate adhesion dependent cell spreading,NA,NA
+Fig S2D (GO:BP),Supramolecular fiber organization,BP,GO:0097435,supramolecular fiber organization,GO,exact,1,EV_proteome,B,supramolecular fiber organization,NA,NA
+Fig S2F (KEGG),Systemic lupus erythematosus,NA,hsa05322,Systemic lupus erythematosus,NA,manual,1,EV_proteome,B,systemic lupus erythematosus,NA,NA
+Fig S2E (GO:CC),Tertiary granule,CC,GO:0070820,tertiary granule,GO,exact,1,EV_proteome,B,tertiary granule,NA,NA
+Fig S2E (GO:CC),Tertiary granule lumen,CC,GO:1904724,tertiary granule lumen,GO,exact,1,EV_proteome,B,tertiary granule lumen,NA,NA
+Fig S2E (GO:CC),Vacuolar lumen,CC,GO:0005775,vacuolar lumen,GO,exact,1,EV_proteome,B,vacuolar lumen,NA,NA

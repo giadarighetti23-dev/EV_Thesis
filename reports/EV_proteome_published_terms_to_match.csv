@@ -1,0 +1,101 @@
+source,published_term,dataset,priority
+Fig 1C (GO:BP),COPI-coated vesicle budding,EV_proteome,A
+Fig 1C (GO:BP),COPI coating of Golgi vesicle,EV_proteome,A
+Fig 1C (GO:BP),COPI vesicle transport,EV_proteome,A
+Fig 1C (GO:BP),Golgi transport vesicle coating,EV_proteome,A
+Fig 1C (GO:BP),Golgi vesicle transport,EV_proteome,A
+Fig 1C (GO:BP),Protein activation cascade,EV_proteome,A
+Fig 1C (GO:BP),Defense response to bacterium,EV_proteome,A
+Fig 1C (GO:BP),Regulation of intrinsic apoptotic signaling pathway,EV_proteome,A
+Fig 1C (GO:BP),"Blood coagulation, fibrin clot formation",EV_proteome,A
+Fig 1C (GO:BP),Proteolysis,EV_proteome,A
+Fig 1C (GO:BP),Regulation of peptidase activity,EV_proteome,A
+Fig 1C (GO:BP),Mitochondrial ATP synthesis coupled electron transport,EV_proteome,A
+Fig 1C (GO:BP),Protein-containing complex assembly,EV_proteome,A
+Fig 1C (GO:BP),Regulation of apoptotic signaling pathway,EV_proteome,A
+Fig 1C (GO:BP),Aerobic electron transport chain,EV_proteome,A
+Fig 1C (GO:BP),Zymogen activation,EV_proteome,A
+Fig 1C (GO:BP),Cellular respiration,EV_proteome,A
+Fig 1C (GO:BP),Energy derivation by oxidation of organic compounds,EV_proteome,A
+Fig 1C (GO:BP),Positive regulation of phagocytosis,EV_proteome,A
+Fig 1C (GO:BP),Positive regulation of cytokine production,EV_proteome,A
+Fig 1C (GO:BP),Positive regulation of peptidase activity,EV_proteome,A
+Fig 1C (GO:BP),Positive regulation of protein catabolic process,EV_proteome,A
+Fig 1C (GO:BP),Regulation of protein catabolic process,EV_proteome,A
+Fig 1C (GO:BP),B cell receptor signaling pathway,EV_proteome,A
+Fig 1C (GO:BP),"Mitochondrial electron transport, cytochrome c to oxygen",EV_proteome,A
+Fig S2D (GO:BP),Actomyosin structure organization,EV_proteome,B
+Fig S2D (GO:BP),Platelet aggregation,EV_proteome,B
+Fig S2D (GO:BP),Endocytosis,EV_proteome,B
+Fig S2D (GO:BP),Cell-matrix adhesion,EV_proteome,B
+Fig S2D (GO:BP),Homotypic cell-cell adhesion,EV_proteome,B
+Fig S2D (GO:BP),Supramolecular fiber organization,EV_proteome,B
+Fig S2D (GO:BP),Muscle contraction,EV_proteome,B
+Fig S2D (GO:BP),Muscle organ development,EV_proteome,B
+Fig S2D (GO:BP),Regulation of cell migration,EV_proteome,B
+Fig S2D (GO:BP),Integrin-mediated signaling pathway,EV_proteome,B
+Fig S2D (GO:BP),Elastic fiber assembly,EV_proteome,B
+Fig S2D (GO:BP),Substrate adhesion-dependent cell spreading,EV_proteome,B
+Fig S2D (GO:BP),Contractile actin filament bundle assembly,EV_proteome,B
+Fig S2D (GO:BP),Stress fiber assembly,EV_proteome,B
+Fig S2D (GO:BP),Regulation of focal adhesion assembly,EV_proteome,B
+Fig S2D (GO:BP),Positive regulation of microtubule nucleation,EV_proteome,B
+Fig S2D (GO:BP),Positive regulation of wound healing,EV_proteome,B
+Fig S2D (GO:BP),Maintenance of blood-brain barrier,EV_proteome,B
+Fig S2D (GO:BP),Nuclear envelope organization,EV_proteome,B
+Fig S2D (GO:BP),Myofibril assembly,EV_proteome,B
+Fig S2D (GO:BP),Regulation of cell-matrix adhesion,EV_proteome,B
+Fig S2D (GO:BP),Negative regulation of cell migration,EV_proteome,B
+Fig S2D (GO:BP),Regulation of microtubule nucleation,EV_proteome,B
+Fig S2D (GO:BP),Positive regulation of actin filament bundle assembly,EV_proteome,B
+Fig S2D (GO:BP),Cell-cell junction assembly,EV_proteome,B
+Fig S2D (GO:BP),Actin filament organization,EV_proteome,B
+Fig S2E (GO:CC),Intracellular organelle lumen,EV_proteome,B
+Fig S2E (GO:CC),Secretory granule lumen,EV_proteome,B
+Fig S2E (GO:CC),Ficolin-1-rich granule,EV_proteome,B
+Fig S2E (GO:CC),Ficolin-1-rich granule lumen,EV_proteome,B
+Fig S2E (GO:CC),Cytoplasmic vesicle lumen,EV_proteome,B
+Fig S2E (GO:CC),Tertiary granule,EV_proteome,B
+Fig S2E (GO:CC),Tertiary granule lumen,EV_proteome,B
+Fig S2E (GO:CC),Vacuolar lumen,EV_proteome,B
+Fig S2E (GO:CC),Endoplasmic reticulum lumen,EV_proteome,B
+Fig S2E (GO:CC),Spherical high-density lipoprotein particle,EV_proteome,B
+Fig S2E (GO:CC),Platelet alpha granule lumen,EV_proteome,B
+Fig S2E (GO:CC),Mitochondrial respiratory chain complex IV,EV_proteome,B
+Fig S2E (GO:CC),Respiratory chain complex IV,EV_proteome,B
+Fig S2E (GO:CC),Lysosome,EV_proteome,B
+Fig S2E (GO:CC),Collagen-containing extracellular matrix,EV_proteome,B
+Fig S2E (GO:CC),Lysosomal lumen,EV_proteome,B
+Fig S2E (GO:CC),Platelet alpha granule,EV_proteome,B
+Fig S2E (GO:CC),Azurophil granule lumen,EV_proteome,B
+Fig S2E (GO:CC),Azurophil granule,EV_proteome,B
+Fig S2E (GO:CC),Secretory granule membrane,EV_proteome,B
+Fig S2E (GO:CC),Endoplasmic reticulum-Golgi intermediate compartment membrane,EV_proteome,B
+Fig S2E (GO:CC),Mitochondrial matrix,EV_proteome,B
+Fig S2E (GO:CC),High-density lipoprotein particle,EV_proteome,B
+Fig S2E (GO:CC),Specific granule lumen,EV_proteome,B
+Fig S2E (GO:CC),Phagocytic vesicle,EV_proteome,B
+Fig S2F (KEGG),Complement and coagulation cascades,EV_proteome,B
+Fig S2F (KEGG),Phagosome,EV_proteome,B
+Fig S2F (KEGG),Huntington disease,EV_proteome,B
+Fig S2F (KEGG),Parkinson disease,EV_proteome,B
+Fig S2F (KEGG),Proteasome,EV_proteome,B
+Fig S2F (KEGG),Citrate cycle (TCA cycle),EV_proteome,B
+Fig S2F (KEGG),Prion disease,EV_proteome,B
+Fig S2F (KEGG),Amyotrophic lateral sclerosis,EV_proteome,B
+Fig S2F (KEGG),Diabetic cardiomyopathy,EV_proteome,B
+Fig S2F (KEGG),Alzheimer disease,EV_proteome,B
+Fig S2F (KEGG),Oxidative phosphorylation,EV_proteome,B
+Fig S2F (KEGG),Antigen processing and presentation,EV_proteome,B
+Fig S2F (KEGG),Neutrophil extracellular trap formation,EV_proteome,B
+Fig S2F (KEGG),Pathways of neurodegeneration,EV_proteome,B
+Fig S2F (KEGG),Protein processing in endoplasmic reticulum,EV_proteome,B
+Fig S2F (KEGG),Spinocerebellar ataxia,EV_proteome,B
+Fig S2F (KEGG),Cholesterol metabolism,EV_proteome,B
+Fig S2F (KEGG),Glyoxylate and dicarboxylate metabolism,EV_proteome,B
+Fig S2F (KEGG),Cardiac muscle contraction,EV_proteome,B
+Fig S2F (KEGG),Glutathione metabolism,EV_proteome,B
+Fig S2F (KEGG),Platelet activation,EV_proteome,B
+Fig S2F (KEGG),Rheumatoid arthritis,EV_proteome,B
+Fig S2F (KEGG),Systemic lupus erythematosus,EV_proteome,B
+Fig S2F (KEGG),PPAR signaling pathway,EV_proteome,B
