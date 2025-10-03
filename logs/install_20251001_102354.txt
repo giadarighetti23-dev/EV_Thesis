@@ -1,0 +1,33 @@
+
+> message("== Inizio installazioni: ", Sys.time())
+
+> message("Working dir: ", getwd())
+
+> # Installa BiocManager se manca
+> if (!requireNamespace("BiocManager", quietly = TRUE))
++   install.packages("BiocManager")
+
+> library(BiocManager)
+
+> # Pacchetti da installare
+> base_pkgs <- c("AnnotationDbi", "GO.db", "GenomeInfoDbData", "GenomeInfoDb")
+
+> bioc_pkgs <- c("clusterProfiler", "org.Hs.eg.db", "enrichplot", "DOSE")
+
+> cran_pkgs <- c("readr", "dplyr", "tibble", "ggplot2")
+
+> # Funzione di installazione sicura
+> safe_install <- function(pkgs, bioc = FALSE) {
++   for (p in pkgs) {
++     if (!requireNamespace(p, quietly = T .... [TRUNCATED] 
+
+> # Esegui installazioni
+> safe_install(base_pkgs, bioc = TRUE)
+
+> safe_install(bioc_pkgs, bioc = TRUE)
+
+> safe_install(cran_pkgs, bioc = FALSE)
+
+> message("== Fine installazioni: ", Sys.time())
+
+> sink()

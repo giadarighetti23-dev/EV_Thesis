@@ -1,0 +1,143 @@
+suppressPackageStartupMessages({
+  library(tidyverse)
+  library(janitor)
+  library(stringdist)
+  library(fuzzyjoin)
+  library(AnnotationDbi)
+  library(GO.db)
+})
+
+# ---- 1. Normalizzazione dei termini ----
+normalize_term <- function(x) {
+  x |>
+    str_to_lower() |>
+    str_replace_all("[^a-z0-9 ]", " ") |>
+    str_squish()
+}
+
+# ---- 2. Costruzione reference GO ----
+build_go_reference <- function() {
+  go_df <- AnnotationDbi::toTable(GO.db::GOTERM) |>
+    as_tibble() |>
+    select(go_id = go_id, term_name = Term) |>
+    mutate(
+      ontology = Ontology(GO.db::GOTERM[go_id]),
+      normalized_term = normalize_term(term_name)
+    ) |>
+    distinct()
+  return(go_df)
+}
+
+# ---- 3. Costruzione reference KEGG ----
+build_kegg_reference <- function() {
+  tryCatch({
+    library(KEGGREST)
+    pathways <- KEGGREST::keggList("pathway", "hsa")
+    tibble(
+      term_id = names(pathways),
+      term_name = unname(pathways),
+      normalized_term = normalize_term(unname(pathways))
+    )
+  }, error = function(e) {
+    warning("⚠️ Impossibile scaricare KEGG online. Creerò reference vuoto.")
+    tibble(term_id = character(), term_name = character(), normalized_term = character())
+  })
+}
+
+# ---- 4. Matching termini ----
+match_terms <- function(terms_df, go_ref, kegg_ref) {
+  # normalizza termini pubblicati
+  terms_df <- terms_df |>
+    mutate(normalized_term = normalize_term(published_term))
+  
+  # match esatto GO
+  exact_go <- terms_df |>
+    inner_join(go_ref, by = "normalized_term") |>
+    mutate(match_method = "exact_GO") |>
+    rename(term_id = go_id)
+  
+  # match esatto KEGG
+  exact_kegg <- terms_df |>
+    inner_join(kegg_ref, by = "normalized_term") |>
+    mutate(match_method = "exact_KEGG")
+  
+  matched_exact <- bind_rows(exact_go, exact_kegg)
+  
+  # individua unmatched
+  unmatched <- anti_join(terms_df, matched_exact, by = "published_term")
+  
+  # fuzzy join con GO (Jaro-Winkler ≥ 0.92)
+  fuzzy_go <- stringdist_left_join(unmatched, go_ref,
+                                   by = "normalized_term",
+                                   method = "jw", max_dist = 0.08,
+                                   distance_col = "dist") |>
+    group_by(published_term) |>
+    slice_min(dist, n = 1, with_ties = FALSE) |>
+    ungroup() |>
+    mutate(term_id = go_id, match_method = "fuzzy_GO")
+  
+  matched_fuzzy <- bind_rows(matched_exact, fuzzy_go)
+  
+  unmatched_final <- anti_join(terms_df, matched_fuzzy, by = "published_term")
+  
+  return(list(matched = matched_fuzzy, unmatched = unmatched_final))
+}
+
+# ---- 5. Applica override manuali ----
+apply_overrides <- function(matched_df, overrides_path) {
+  if (file.exists(overrides_path)) {
+    overrides <- readr::read_csv(overrides_path, show_col_types = FALSE)
+    message("✅ Overrides trovati: ", nrow(overrides))
+    matched_df <- matched_df |>
+      rows_update(overrides,
+                  by = "published_term",
+                  unmatched = "ignore")
+  } else {
+    message("ℹ️ Nessun override trovato.")
+  }
+  return(matched_df)
+}
+
+# ---- 6. Validazione finale ----
+validate_mapping <- function(df) {
+  stopifnot(all(c("published_term","term_id") %in% names(df)))
+  df <- df |>
+    mutate(valid_id = str_detect(term_id, "GO:|hsa"))
+  invalid <- df |> filter(!valid_id)
+  if (nrow(invalid) > 0) {
+    warning("⚠️ Alcuni ID non validi:\n", paste(invalid$published_term, collapse = ", "))
+  }
+  df
+}
+
+# ---- 7. Funzione principale ----
+run_match <- function(
+    terms_csv = "reports/EV_proteome_published_terms_to_match.csv",
+    overrides_csv = "reports/EV_proteome_manual_overrides.csv",
+    out_csv = "reports/EV_proteome_published_terms_2025-10-02.csv",
+    out_unmatched = "reports/EV_proteome_published_terms_unmatched_2025-10-02.csv"
+) {
+  message("📥 Carico termini pubblicati da: ", terms_csv)
+  terms <- readr::read_csv(terms_csv, show_col_types = FALSE)
+  
+  message("🔍 Costruisco reference GO/KEGG...")
+  go_ref <- build_go_reference()
+  kegg_ref <- build_kegg_reference()
+  
+  message("⚙️ Eseguo matching...")
+  res <- match_terms(terms, go_ref, kegg_ref)
+  
+  matched <- res$matched |> apply_overrides(overrides_csv) |> validate_mapping()
+  unmatched <- res$unmatched
+  
+  message("🧾 Matched: ", nrow(matched), " | Unmatched: ", nrow(unmatched))
+  readr::write_csv(matched, out_csv)
+  readr::write_csv(unmatched, out_unmatched)
+  
+  message("📁 Risultati salvati in:\n  - ", out_csv, "\n  - ", out_unmatched)
+  invisible(list(summary = tibble(
+    total = nrow(terms),
+    matched = nrow(matched),
+    unmatched = nrow(unmatched)
+  )))
+}
